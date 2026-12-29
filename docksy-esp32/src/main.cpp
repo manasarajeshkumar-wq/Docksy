@@ -1,18 +1,40 @@
-#include <Arduino.h>
+#include <Arduino.h>  
 
-// put function declarations here:
-int myFunction(int, int);
 
-void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+constexpr int HALL_PIN = 33;
+constexpr int BUZZER_PIN = 13;
+
+constexpr int NUM_READINGS= 20;
+
+
+void setup() 
+{
+  Serial.begin(115200);
+  pinMode(HALL_PIN, INPUT);
+  Serial.println("DOCKSY IS AWAKE!");
+
 }
 
-void loop() {
+
+int readHallSensor() {
+  int total = 0;
+  for (int i = 1; i <= NUM_READINGS; i++) {
+    total += analogReadMilliVolts(HALL_PIN);
+    delay(5); // Small delay to allow for sensor stabilization
+  }
+  return total / NUM_READINGS; // Return the average reading
+}
+
+
+void loop() 
+{
+  int sensorValue = readHallSensor();
+  Serial.print(" Average Sensor Value: ");
+  Serial.println(sensorValue);  
+  Serial.print(" mV ");
+
+  delay(500); // Delay for 500 milliseconds before the next reading
   // put your main code here, to run repeatedly:
 }
 
 // put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
-}
