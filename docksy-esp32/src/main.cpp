@@ -1,6 +1,7 @@
 #include <Arduino.h>  
 #include <Wire.h>
 #include <U8g2lib.h>
+#include "alarm_audit.h"
 
 
 U8G2_SSD1306_128X64_NONAME_F_HW_I2C oled(U8G2_R0,U8X8_PIN_NONE,22,21);
@@ -29,10 +30,24 @@ void happyFace();
 void worriedFace();
 void angryFace();
 
+const char* actions[] = {
+  "Lift 4 seconds",
+  "Bump desk",
+  "Lift 1 second",
+  "Lift 4 seconds",
+  "Nudge phone",
+  "Lift slowly, hold 3 seconds",
+  "Metal or magnet nearby",
+  "Lift with other hand, 4 seconds",
+  "Tug cable (next round: wave hand)",
+  "Lift 4 seconds"
+};
+int trialNum = 0;
 
 void setup() 
 {
   Serial.begin(115200);
+  startAlarmAudit();
   oled.begin();
   happyFace();
   pinMode(HALL_PIN, INPUT);
@@ -175,6 +190,14 @@ int readHallSensor() {
 
 void loop() 
 {
+  if (Serial.read() == 'n' && trialNum < 100)
+{
+  Serial.print("TRIAL ");
+  Serial.print(trialNum + 1);
+  Serial.print(": ");
+  Serial.println(actions[trialNum % 10]);
+  trialNum++;
+}
   int sensorValue = readHallSensor();
   int change = abs(sensorValue - baseline);
 
@@ -205,6 +228,10 @@ void loop()
     
     if (phoneHere==true)  // Phone is placed on the dock
     {
+      if (currentState == GRACE || currentState == WARNING)  // The phone is back from a pickup
+      {
+        auditPickup(liftTime, millis() - liftTime, currentState == WARNING);
+      }
       currentState = FOCUS;
       happyFace();
       liftTime = 0;
@@ -233,7 +260,7 @@ void loop()
   }
 
 
-  if (millis() - lastPrint >= 500)  
+  if (millis() - lastPrint >= 2000)  
   {
     lastPrint = millis();
     Serial.printf("Sensor: %d mV, change: %d mV\n", sensorValue, change);  // Print sensor value and change every 500 ms
@@ -251,4 +278,4 @@ void loop()
   
 
 
-// put function definitions here:
+
