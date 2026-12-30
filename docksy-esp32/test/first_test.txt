@@ -1,0 +1,597 @@
+DOCKSY IS AWAKE!
+Baseline: 1289 mV
+TRIAL 1: Lift 4 seconds
+Sensor: 1282 mV, change: 7 mV
+PHONE DETECTED!
+Sensor: 2387 mV, change: 1098 mV
+PHONE REMOVED!
+Sensor: 1290 mV, change: 1 mV
+WARNING!
+Sensor: 1288 mV, change: 1 mV
+PHONE DETECTED!
+TRIAL 2: Bump desk
+Sensor: 1905 mV, change: 616 mV
+PHONE REMOVED!
+Sensor: 1258 mV, change: 31 mV
+PHONE DETECTED!
+Sensor: 2516 mV, change: 1227 mV
+Sensor: 2516 mV, change: 1227 mV
+TRIAL 3: Lift 1 second
+PHONE REMOVED!
+Sensor: 1317 mV, change: 28 mV
+PHONE DETECTED!
+Sensor: 2517 mV, change: 1228 mV
+TRIAL 4: Lift 4 seconds
+Sensor: 1664 mV, change: 375 mV
+PHONE REMOVED!
+Sensor: 1292 mV, change: 3 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2516 mV, change: 1227 mV
+TRIAL 5: Nudge phone
+Sensor: 2518 mV, change: 1229 mV
+Sensor: 2517 mV, change: 1228 mV
+Sensor: 2515 mV, change: 1226 mV
+TRIAL 6: Lift slowly, hold 3 seconds
+Sensor: 2517 mV, change: 1228 mV
+PHONE REMOVED!
+Sensor: 1313 mV, change: 24 mV
+WARNING!
+Sensor: 1290 mV, change: 1 mV
+PHONE DETECTED!
+Sensor: 2516 mV, change: 1227 mV
+TRIAL 7: Metal or magnet nearby
+Sensor: 2516 mV, change: 1227 mV
+Sensor: 2516 mV, change: 1227 mV
+Sensor: 2517 mV, change: 1228 mV
+Sensor: 2518 mV, change: 1229 mV
+TRIAL 8: Lift with other hand, 4 seconds
+Sensor: 2514 mV, change: 1225 mV
+PHONE REMOVED!
+Sensor: 1290 mV, change: 1 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2516 mV, change: 1227 mV
+TRIAL 9: Tug cable (next round: wave hand)
+Sensor: 2514 mV, change: 1225 mV
+Sensor: 2516 mV, change: 1227 mV
+Sensor: 2497 mV, change: 1208 mV
+TRIAL 10: Lift 4 seconds
+Sensor: 2507 mV, change: 1218 mV
+PHONE REMOVED!
+Sensor: 1279 mV, change: 10 mV
+WARNING!
+Sensor: 2230 mV, change: 941 mV
+PHONE DETECTED!
+Sensor: 2508 mV, change: 1219 mV
+TRIAL 11: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1290 mV, change: 1 mV
+WARNING!
+Sensor: 1291 mV, change: 2 mV
+PHONE DETECTED!
+Sensor: 2516 mV, change: 1227 mV
+TRIAL 12: Bump desk
+Sensor: 2515 mV, change: 1226 mV
+Sensor: 2513 mV, change: 1224 mV
+TRIAL 13: Lift 1 second
+Sensor: 2515 mV, change: 1226 mV
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 2515 mV, change: 1226 mV
+TRIAL 14: Lift 4 seconds
+Sensor: 2515 mV, change: 1226 mV
+PHONE REMOVED!
+Sensor: 1292 mV, change: 3 mV
+WARNING!
+Sensor: 1819 mV, change: 530 mV
+PHONE DETECTED!
+Sensor: 2514 mV, change: 1225 mV
+TRIAL 15: Nudge phone
+Sensor: 2515 mV, change: 1226 mV
+Sensor: 2514 mV, change: 1225 mV
+TRIAL 16: Lift slowly, hold 3 seconds
+Sensor: 2439 mV, change: 1150 mV
+PHONE REMOVED!
+Sensor: 1292 mV, change: 3 mV
+WARNING!
+Sensor: 2404 mV, change: 1115 mV
+PHONE DETECTED!
+TRIAL 17: Metal or magnet nearby
+Sensor: 2516 mV, change: 1227 mV
+Sensor: 2515 mV, change: 1226 mV
+Sensor: 2514 mV, change: 1225 mV
+TRIAL 18: Lift with other hand, 4 seconds
+Sensor: 2514 mV, change: 1225 mV
+PHONE REMOVED!
+Sensor: 1292 mV, change: 3 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2515 mV, change: 1226 mV
+TRIAL 19: Tug cable (next round: wave hand)
+Sensor: 2517 mV, change: 1228 mV
+Sensor: 2517 mV, change: 1228 mV
+Sensor: 2516 mV, change: 1227 mV
+TRIAL 20: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1294 mV, change: 5 mV
+WARNING!
+Sensor: 1292 mV, change: 3 mV
+PHONE DETECTED!
+Sensor: 2516 mV, change: 1227 mV
+TRIAL 21: Lift 4 seconds
+Sensor: 2515 mV, change: 1226 mV
+PHONE REMOVED!
+Sensor: 1292 mV, change: 3 mV
+WARNING!
+Sensor: 1279 mV, change: 10 mV
+PHONE DETECTED!
+Sensor: 2516 mV, change: 1227 mV
+TRIAL 22: Bump desk
+Sensor: 2515 mV, change: 1226 mV
+PHONE REMOVED!
+Sensor: 1407 mV, change: 118 mV
+PHONE DETECTED!
+Sensor: 1561 mV, change: 272 mV
+TRIAL 23: Lift 1 second
+PHONE REMOVED!
+Sensor: 1278 mV, change: 11 mV
+PHONE DETECTED!
+Sensor: 1453 mV, change: 164 mV
+TRIAL 24: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1284 mV, change: 5 mV
+WARNING!
+Sensor: 1394 mV, change: 105 mV
+PHONE DETECTED!
+PHONE REMOVED!
+Sensor: 1380 mV, change: 91 mV
+TRIAL 25: Nudge phone
+WARNING!
+Sensor: 1482 mV, change: 193 mV
+PHONE DETECTED!
+Sensor: 1790 mV, change: 501 mV
+Sensor: 2501 mV, change: 1212 mV
+Sensor: 2519 mV, change: 1230 mV
+TRIAL 26: Lift slowly, hold 3 seconds
+Sensor: 2500 mV, change: 1211 mV
+PHONE REMOVED!
+Sensor: 1286 mV, change: 3 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2521 mV, change: 1232 mV
+Sensor: 2520 mV, change: 1231 mV
+TRIAL 27: Metal or magnet nearby
+Sensor: 2520 mV, change: 1231 mV
+Sensor: 2502 mV, change: 1213 mV
+Sensor: 2033 mV, change: 744 mV
+Sensor: 2253 mV, change: 964 mV
+TRIAL 28: Lift with other hand, 4 seconds
+Sensor: 1830 mV, change: 541 mV
+PHONE REMOVED!
+Sensor: 1287 mV, change: 2 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2521 mV, change: 1232 mV
+Sensor: 2521 mV, change: 1232 mV
+TRIAL 29: Tug cable (next round: wave hand)
+Sensor: 2520 mV, change: 1231 mV
+Sensor: 2520 mV, change: 1231 mV
+TRIAL 30: Lift 4 seconds
+Sensor: 2495 mV, change: 1206 mV
+PHONE REMOVED!
+Sensor: 1286 mV, change: 3 mV
+WARNING!
+PHONE DETECTED!
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 1547 mV, change: 258 mV
+Sensor: 1537 mV, change: 248 mV
+TRIAL 31: Lift 4 seconds
+Sensor: 1347 mV, change: 58 mV
+PHONE REMOVED!
+WARNING!
+Sensor: 1285 mV, change: 4 mV
+PHONE DETECTED!
+Sensor: 1954 mV, change: 665 mV
+TRIAL 32: Bump desk
+Sensor: 1861 mV, change: 572 mV
+Sensor: 1765 mV, change: 476 mV
+TRIAL 33: Lift 1 second
+Sensor: 1537 mV, change: 248 mV
+Sensor: 1516 mV, change: 227 mV
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 2482 mV, change: 1193 mV
+TRIAL 34: Lift 4 seconds
+Sensor: 1250 mV, change: 39 mV
+PHONE REMOVED!
+WARNING!
+Sensor: 1278 mV, change: 11 mV
+PHONE DETECTED!
+Sensor: 1889 mV, change: 600 mV
+Sensor: 2433 mV, change: 1144 mV
+TRIAL 35: Nudge phone
+Sensor: 2085 mV, change: 796 mV
+Sensor: 1925 mV, change: 636 mV
+TRIAL 36: Lift slowly, hold 3 seconds
+Sensor: 1789 mV, change: 500 mV
+PHONE REMOVED!
+Sensor: 1286 mV, change: 3 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2515 mV, change: 1226 mV
+Sensor: 2399 mV, change: 1110 mV
+TRIAL 37: Metal or magnet nearby
+Sensor: 2260 mV, change: 971 mV
+Sensor: 2166 mV, change: 877 mV
+Sensor: 2405 mV, change: 1116 mV
+Sensor: 2401 mV, change: 1112 mV
+TRIAL 38: Lift with other hand, 4 seconds
+Sensor: 2340 mV, change: 1051 mV
+PHONE REMOVED!
+Sensor: 1281 mV, change: 8 mV
+WARNING!
+Sensor: 1329 mV, change: 40 mV
+PHONE DETECTED!
+Sensor: 2429 mV, change: 1140 mV
+TRIAL 39: Tug cable (next round: wave hand)
+Sensor: 1497 mV, change: 208 mV
+PHONE REMOVED!
+Sensor: 1341 mV, change: 52 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2515 mV, change: 1226 mV
+TRIAL 40: Lift 4 seconds
+Sensor: 1936 mV, change: 647 mV
+Sensor: 1834 mV, change: 545 mV
+PHONE REMOVED!
+Sensor: 1247 mV, change: 42 mV
+WARNING!
+Sensor: 1249 mV, change: 40 mV
+PHONE DETECTED!
+Sensor: 1694 mV, change: 405 mV
+TRIAL 41: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1277 mV, change: 12 mV
+WARNING!
+Sensor: 1278 mV, change: 11 mV
+PHONE DETECTED!
+Sensor: 2279 mV, change: 990 mV
+TRIAL 42: Bump desk
+Sensor: 2223 mV, change: 934 mV
+Sensor: 2210 mV, change: 921 mV
+TRIAL 43: Lift 1 second
+PHONE REMOVED!
+Sensor: 1293 mV, change: 4 mV
+PHONE DETECTED!
+TRIAL 44: Lift 4 seconds
+Sensor: 2403 mV, change: 1114 mV
+PHONE REMOVED!
+Sensor: 1275 mV, change: 14 mV
+WARNING!
+Sensor: 1279 mV, change: 10 mV
+PHONE DETECTED!
+Sensor: 2227 mV, change: 938 mV
+TRIAL 45: Nudge phone
+Sensor: 2211 mV, change: 922 mV
+Sensor: 2304 mV, change: 1015 mV
+TRIAL 46: Lift slowly, hold 3 seconds
+Sensor: 1734 mV, change: 445 mV
+PHONE REMOVED!
+Sensor: 1287 mV, change: 2 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2362 mV, change: 1073 mV
+TRIAL 47: Metal or magnet nearby
+Sensor: 2182 mV, change: 893 mV
+TRIAL 48: Lift with other hand, 4 seconds
+Sensor: 2221 mV, change: 932 mV
+PHONE REMOVED!
+Sensor: 1288 mV, change: 1 mV
+WARNING!
+Sensor: 1288 mV, change: 1 mV
+PHONE DETECTED!
+Sensor: 2146 mV, change: 857 mV
+TRIAL 49: Tug cable (next round: wave hand)
+Sensor: 2081 mV, change: 792 mV
+TRIAL 50: Lift 4 seconds
+Sensor: 1981 mV, change: 692 mV
+PHONE REMOVED!
+Sensor: 1289 mV, change: 0 mV
+WARNING!
+Sensor: 1306 mV, change: 17 mV
+PHONE DETECTED!
+Sensor: 2266 mV, change: 977 mV
+TRIAL 51: Lift 4 seconds
+Sensor: 1685 mV, change: 396 mV
+PHONE REMOVED!
+Sensor: 1285 mV, change: 4 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2322 mV, change: 1033 mV
+TRIAL 52: Bump desk
+Sensor: 2239 mV, change: 950 mV
+Sensor: 2164 mV, change: 875 mV
+Sensor: 2296 mV, change: 1007 mV
+TRIAL 53: Lift 1 second
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 1978 mV, change: 689 mV
+TRIAL 54: Lift 4 seconds
+Sensor: 2066 mV, change: 777 mV
+PHONE REMOVED!
+Sensor: 1288 mV, change: 1 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2139 mV, change: 850 mV
+TRIAL 55: Nudge phone
+Sensor: 2117 mV, change: 828 mV
+Sensor: 2191 mV, change: 902 mV
+TRIAL 56: Lift slowly, hold 3 seconds
+PHONE REMOVED!
+Sensor: 1291 mV, change: 2 mV
+WARNING!
+Sensor: 1284 mV, change: 5 mV
+PHONE DETECTED!
+TRIAL 57: Metal or magnet nearby
+Sensor: 2387 mV, change: 1098 mV
+Sensor: 2229 mV, change: 940 mV
+TRIAL 58: Lift with other hand, 4 seconds
+PHONE REMOVED!
+Sensor: 1289 mV, change: 0 mV
+WARNING!
+Sensor: 1284 mV, change: 5 mV
+PHONE DETECTED!
+TRIAL 59: Tug cable (next round: wave hand)
+Sensor: 2330 mV, change: 1041 mV
+TRIAL 60: Lift 4 seconds
+Sensor: 2345 mV, change: 1056 mV
+PHONE REMOVED!
+Sensor: 1288 mV, change: 1 mV
+WARNING!
+Sensor: 1354 mV, change: 65 mV
+PHONE DETECTED!
+TRIAL 61: Lift 4 seconds
+Sensor: 2315 mV, change: 1026 mV
+PHONE REMOVED!
+Sensor: 1289 mV, change: 0 mV
+WARNING!
+Sensor: 1289 mV, change: 0 mV
+PHONE DETECTED!
+Sensor: 2287 mV, change: 998 mV
+TRIAL 62: Bump desk
+Sensor: 2290 mV, change: 1001 mV
+Sensor: 2282 mV, change: 993 mV
+TRIAL 63: Lift 1 second
+PHONE REMOVED!
+Sensor: 1283 mV, change: 6 mV
+PHONE DETECTED!
+TRIAL 64: Lift 4 seconds
+Sensor: 2327 mV, change: 1038 mV
+PHONE REMOVED!
+Sensor: 1285 mV, change: 4 mV
+WARNING!
+Sensor: 1327 mV, change: 38 mV
+PHONE DETECTED!
+TRIAL 65: Nudge phone
+Sensor: 2203 mV, change: 914 mV
+Sensor: 2286 mV, change: 997 mV
+TRIAL 66: Lift slowly, hold 3 seconds
+Sensor: 2278 mV, change: 989 mV
+PHONE REMOVED!
+Sensor: 1284 mV, change: 5 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2338 mV, change: 1049 mV
+TRIAL 67: Metal or magnet nearby
+Sensor: 2350 mV, change: 1061 mV
+TRIAL 68: Lift with other hand, 4 seconds
+Sensor: 1288 mV, change: 1 mV
+PHONE REMOVED!
+WARNING!
+Sensor: 1285 mV, change: 4 mV
+PHONE DETECTED!
+Sensor: 2297 mV, change: 1008 mV
+TRIAL 69: Tug cable (next round: wave hand)
+Sensor: 2218 mV, change: 929 mV
+Sensor: 2287 mV, change: 998 mV
+TRIAL 70: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1285 mV, change: 4 mV
+WARNING!
+Sensor: 1284 mV, change: 5 mV
+PHONE DETECTED!
+TRIAL 71: Lift 4 seconds
+Sensor: 2281 mV, change: 992 mV
+PHONE REMOVED!
+Sensor: 1284 mV, change: 5 mV
+WARNING!
+Sensor: 1577 mV, change: 288 mV
+PHONE DETECTED!
+TRIAL 72: Bump desk
+Sensor: 2335 mV, change: 1046 mV
+Sensor: 2345 mV, change: 1056 mV
+Sensor: 2229 mV, change: 940 mV
+TRIAL 73: Lift 1 second
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 2335 mV, change: 1046 mV
+TRIAL 74: Lift 4 seconds
+Sensor: 1518 mV, change: 229 mV
+PHONE REMOVED!
+Sensor: 1283 mV, change: 6 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2300 mV, change: 1011 mV
+TRIAL 75: Nudge phone
+Sensor: 1942 mV, change: 653 mV
+Sensor: 2048 mV, change: 759 mV
+TRIAL 76: Lift slowly, hold 3 seconds
+Sensor: 2170 mV, change: 881 mV
+PHONE REMOVED!
+Sensor: 1286 mV, change: 3 mV
+WARNING!
+Sensor: 1284 mV, change: 5 mV
+PHONE DETECTED!
+Sensor: 2151 mV, change: 862 mV
+TRIAL 77: Metal or magnet nearby
+Sensor: 2326 mV, change: 1037 mV
+TRIAL 78: Lift with other hand, 4 seconds
+PHONE REMOVED!
+Sensor: 1283 mV, change: 6 mV
+WARNING!
+Sensor: 1282 mV, change: 7 mV
+PHONE DETECTED!
+Sensor: 2213 mV, change: 924 mV
+TRIAL 79: Tug cable (next round: wave hand)
+Sensor: 2130 mV, change: 841 mV
+Sensor: 1974 mV, change: 685 mV
+TRIAL 80: Lift 4 seconds
+Sensor: 2019 mV, change: 730 mV
+PHONE REMOVED!
+Sensor: 1277 mV, change: 12 mV
+WARNING!
+Sensor: 1277 mV, change: 12 mV
+PHONE DETECTED!
+Sensor: 2342 mV, change: 1053 mV
+TRIAL 81: Lift 4 seconds
+Sensor: 2267 mV, change: 978 mV
+PHONE REMOVED!
+Sensor: 1277 mV, change: 12 mV
+WARNING!
+Sensor: 1277 mV, change: 12 mV
+PHONE DETECTED!
+Sensor: 2251 mV, change: 962 mV
+TRIAL 82: Bump desk
+Sensor: 2179 mV, change: 890 mV
+Sensor: 2018 mV, change: 729 mV
+TRIAL 83: Lift 1 second
+Sensor: 1285 mV, change: 4 mV
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 2322 mV, change: 1033 mV
+TRIAL 84: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1282 mV, change: 7 mV
+WARNING!
+Sensor: 1282 mV, change: 7 mV
+PHONE DETECTED!
+Sensor: 2288 mV, change: 999 mV
+TRIAL 85: Nudge phone
+Sensor: 2227 mV, change: 938 mV
+Sensor: 1822 mV, change: 533 mV
+TRIAL 86: Lift slowly, hold 3 seconds
+Sensor: 1848 mV, change: 559 mV
+PHONE REMOVED!
+Sensor: 1283 mV, change: 6 mV
+WARNING!
+Sensor: 1286 mV, change: 3 mV
+PHONE DETECTED!
+TRIAL 87: Metal or magnet nearby
+Sensor: 2343 mV, change: 1054 mV
+TRIAL 88: Lift with other hand, 4 seconds
+Sensor: 1842 mV, change: 553 mV
+PHONE REMOVED!
+Sensor: 1282 mV, change: 7 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2065 mV, change: 776 mV
+TRIAL 89: Tug cable (next round: wave hand)
+Sensor: 2061 mV, change: 772 mV
+TRIAL 90: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1282 mV, change: 7 mV
+WARNING!
+Sensor: 1283 mV, change: 6 mV
+PHONE DETECTED!
+Sensor: 2354 mV, change: 1065 mV
+TRIAL 91: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1283 mV, change: 6 mV
+WARNING!
+Sensor: 1283 mV, change: 6 mV
+PHONE DETECTED!
+Sensor: 2327 mV, change: 1038 mV
+TRIAL 92: Bump desk
+Sensor: 2114 mV, change: 825 mV
+Sensor: 2282 mV, change: 993 mV
+TRIAL 93: Lift 1 second
+Sensor: 1346 mV, change: 57 mV
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 2364 mV, change: 1075 mV
+TRIAL 94: Lift 4 seconds
+PHONE REMOVED!
+Sensor: 1284 mV, change: 5 mV
+WARNING!
+Sensor: 1283 mV, change: 6 mV
+PHONE DETECTED!
+PHONE REMOVED!
+Sensor: 1306 mV, change: 17 mV
+PHONE DETECTED!
+Sensor: 1639 mV, change: 350 mV
+TRIAL 95: Nudge phone
+Sensor: 1618 mV, change: 329 mV
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 1592 mV, change: 303 mV
+TRIAL 96: Lift slowly, hold 3 seconds
+Sensor: 1515 mV, change: 226 mV
+PHONE REMOVED!
+Sensor: 1283 mV, change: 6 mV
+WARNING!
+PHONE DETECTED!
+Sensor: 2012 mV, change: 723 mV
+TRIAL 97: Metal or magnet nearby
+Sensor: 2037 mV, change: 748 mV
+TRIAL 98: Lift with other hand, 4 seconds
+Sensor: 2130 mV, change: 841 mV
+PHONE REMOVED!
+Sensor: 1283 mV, change: 6 mV
+WARNING!
+Sensor: 1415 mV, change: 126 mV
+PHONE DETECTED!
+Sensor: 1763 mV, change: 474 mV
+TRIAL 99: Tug cable (next round: wave hand)
+Sensor: 1777 mV, change: 488 mV
+TRIAL 100: Lift 4 seconds
+Sensor: 1439 mV, change: 150 mV
+PHONE REMOVED!
+WARNING!
+Sensor: 1279 mV, change: 10 mV
+PHONE DETECTED!
+Sensor: 2338 mV, change: 1049 mV
+Sensor: 2374 mV, change: 1085 mV
+PHONE REMOVED!
+Sensor: 1278 mV, change: 11 mV
+WARNING!
+Sensor: 1284 mV, change: 5 mV
+Sensor: 1286 mV, change: 3 mV
+PHONE DETECTED!
+Sensor: 1696 mV, change: 407 mV
+Sensor: 1807 mV, change: 518 mV
+PHONE REMOVED!
+Sensor: 1344 mV, change: 55 mV
+WARNING!
+Sensor: 1392 mV, change: 103 mV
+PHONE DETECTED!
+Sensor: 142 mV, change: 1147 mV
+PHONE REMOVED!
+Sensor: 1288 mV, change: 1 mV
+WARNING!
+Sensor: 1593 mV, change: 304 mV
+PHONE DETECTED!
+Sensor: 1503 mV, change: 214 mV
+PHONE REMOVED!
+PHONE DETECTED!
+Sensor: 1773 mV, change: 484 mV
+PHONE REMOVED!
+PHONE DETECTED!
+PHONE REMOVED!
+Sensor: 1382 mV, change: 93 mV
+PHONE DETECTED!
+PHONE REMOVED!
+Sensor: 1303 mV, change: 14 mV
+WARNING!
+Sensor: 1292 mV, change: 3 mV
