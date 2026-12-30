@@ -1,10 +1,8 @@
 # Test results
 
 ## Run 1: desk setup
-**Goal:** check that Desk Buddy notices every pickup and ignores everything else.
-
-### How I tested it
-The ESP32 showed me which action to do for each of 100 trials: 60 lifts and 40 things that should be ignored. I did each one by hand, then compared the action with what the sensor logged. The order was fixed, not random.
+Setup: magnet on phone, Hall sensor taped to side of container with 3mm plastic walls, no printed body (a prototype was used)
+100 trials in a fixed order, counted by hand from the log.
 
 | Test | Result |
 |---|---|
@@ -16,7 +14,6 @@ The ESP32 showed me which action to do for each of 100 trials: 60 lifts and 40 t
 | Metal or magnet nearby, no false alarm | 10 of 10 |
 | Cable tug or hand wave, no false alarm | 10 of 10 |
 
-### Next steps
-- Use a fitted phone slot to stop the sliding, then repeat the 100 trials
-- Record how long each pickup lasts
-- Run it for 6 hours to measure false alarms per hour
+**Problem found:** the phone could slide sideways, away from the sensor.
+**Planned fix:** a slot that holds the phone in place.
+**Not tested yet:** pickup durations, 6-hour run, printed body.
