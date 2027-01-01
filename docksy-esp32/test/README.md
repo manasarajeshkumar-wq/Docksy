@@ -17,15 +17,7 @@ The sensor runs on 5 V, but the ESP32's pins are only safe up to 3.3 V, so two 1
 Testing
 I ran 100 trials on a desk prototype, without the servo arm: 60 real lifts, and 40 actions that should be ignored. The ESP32 prompted each action in a fixed order, I did it by hand, and I compared it with the sensor log.
 
-Action	Passed
-Lift for 4 seconds	30 of 30
-Lift for 1 second, no warning expected	10 of 10
-Slow lift	10 of 10
-Lift with the other hand	10 of 10
-Bump the desk	8 of 10
-Nudge the phone	8 of 10
-Metal or a magnet nearby	10 of 10
-Tug the cable or wave a hand	9 of 10
+![alt text](image.png)
 It detected 60 of 60 lifts, with 5 false alarms in the 40 non-lift trials. In three lift trials, the log also shows a brief extra "removed" as I put the phone back, which I didn't count in the 5.
 
 The full results are in test/results.md, and the raw log is in test/first_test.txt.
